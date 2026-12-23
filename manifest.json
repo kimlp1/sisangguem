@@ -1,0 +1,1 @@
+{"name": "시상금 계산기", "short_name": "시상금계산기", "start_url": ".", "display": "standalone", "background_color": "#143c8c", "theme_color": "#143c8c", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
